@@ -361,3 +361,5 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 /src/Samples/AzureBusWriterSampleConsole/appsettings.local.json
+
+**/appsettings.local.json
